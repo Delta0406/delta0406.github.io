@@ -2279,29 +2279,6 @@
     },
     {
       "Id": 0,
-      "PostId": "2098594909744443392",
-      "RecruitPostId": 122526,
-      "RecruitPostName": "云mall-java后端开发工程师-电商",
-      "CountryName": "中国",
-      "LocationName": "重庆",
-      "BGName": "CSIG",
-      "ComCode": "YUNZHI",
-      "ComName": "腾讯云智研发子公司",
-      "ProductName": "云Mall",
-      "CategoryName": "技术",
-      "Responsibility": "1.负责电商核心系统从需求分析、方案设计到开发上线的完整交付；\r\n2.参与电商业务模型和平台架构设计，支撑复杂交易场景及业务持续发展；\r\n3.负责系统性能、稳定性和线上问题治理，推动系统持续演进；\r\n4.在研发过程中合理使用 AI，提高研发效率和交付质量，并对最终结果负责；\r\n5.与产品、前端、测试及相关团队协作，将业务规则、技术约束和工程经验转化为 AI 可理解、可验证、可复用的项目知识和研发工作流；\r\n6.该岗位签约主体为云智。",
-      "LastUpdateTime": "2026年11月11日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "三年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
-      "Requirement": "1.具备扎实的 Java 基础和良好的工程实践，能够编写结构清晰、易于维护的代码；\r\n2.熟悉 Spring Boot、Spring Cloud、MySQL、Redis、消息队列等常用技术，具备数据库设计、性能优化及相关项目经验；\r\n3.具备分布式系统设计和生产实践能力，能够保障系统稳定运行，并独立定位和解决线上问题；\r\n4.具备电商或其他复杂交易系统的分析与建模能力，能够深入负责一个业务方向，并理解电商核心链路及相关上下游逻辑；\r\n5.能够熟练使用 AI 开发工具，准确描述问题并提供必要的业务和代码上下文，同时能独立判断和验证生成结果，对最终质量和数据安全负责；\r\n6.具备良好的沟通协作和问题解决能力，对技术有热情，愿意持续学习并了解相关技术领域。"
-    },
-    {
-      "Id": 0,
       "PostId": "2098594908700061696",
       "RecruitPostId": 122525,
       "RecruitPostName": "云mall-java后端开发工程师-电商",
@@ -2321,6 +2298,29 @@
       "RequireWorkYearsName": "三年以上工作经验",
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2098594908700061696",
+      "Requirement": "1.具备扎实的 Java 基础和良好的工程实践，能够编写结构清晰、易于维护的代码；\r\n2.熟悉 Spring Boot、Spring Cloud、MySQL、Redis、消息队列等常用技术，具备数据库设计、性能优化及相关项目经验；\r\n3.具备分布式系统设计和生产实践能力，能够保障系统稳定运行，并独立定位和解决线上问题；\r\n4.具备电商或其他复杂交易系统的分析与建模能力，能够深入负责一个业务方向，并理解电商核心链路及相关上下游逻辑；\r\n5.能够熟练使用 AI 开发工具，准确描述问题并提供必要的业务和代码上下文，同时能独立判断和验证生成结果，对最终质量和数据安全负责；\r\n6.具备良好的沟通协作和问题解决能力，对技术有热情，愿意持续学习并了解相关技术领域。"
+    },
+    {
+      "Id": 0,
+      "PostId": "2098594909744443392",
+      "RecruitPostId": 122526,
+      "RecruitPostName": "云mall-java后端开发工程师-电商",
+      "CountryName": "中国",
+      "LocationName": "重庆",
+      "BGName": "CSIG",
+      "ComCode": "YUNZHI",
+      "ComName": "腾讯云智研发子公司",
+      "ProductName": "云Mall",
+      "CategoryName": "技术",
+      "Responsibility": "1.负责电商核心系统从需求分析、方案设计到开发上线的完整交付；\r\n2.参与电商业务模型和平台架构设计，支撑复杂交易场景及业务持续发展；\r\n3.负责系统性能、稳定性和线上问题治理，推动系统持续演进；\r\n4.在研发过程中合理使用 AI，提高研发效率和交付质量，并对最终结果负责；\r\n5.与产品、前端、测试及相关团队协作，将业务规则、技术约束和工程经验转化为 AI 可理解、可验证、可复用的项目知识和研发工作流；\r\n6.该岗位签约主体为云智。",
+      "LastUpdateTime": "2026年11月11日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "三年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2098594909744443392",
       "Requirement": "1.具备扎实的 Java 基础和良好的工程实践，能够编写结构清晰、易于维护的代码；\r\n2.熟悉 Spring Boot、Spring Cloud、MySQL、Redis、消息队列等常用技术，具备数据库设计、性能优化及相关项目经验；\r\n3.具备分布式系统设计和生产实践能力，能够保障系统稳定运行，并独立定位和解决线上问题；\r\n4.具备电商或其他复杂交易系统的分析与建模能力，能够深入负责一个业务方向，并理解电商核心链路及相关上下游逻辑；\r\n5.能够熟练使用 AI 开发工具，准确描述问题并提供必要的业务和代码上下文，同时能独立判断和验证生成结果，对最终质量和数据安全负责；\r\n6.具备良好的沟通协作和问题解决能力，对技术有热情，愿意持续学习并了解相关技术领域。"
     },
     {
@@ -3920,6 +3920,6 @@
   ],
   "stats": {
     "total": 165,
-    "update_time": "2026-11-28 06:46:49"
+    "update_time": "2026-11-29 06:06:48"
   }
 }
