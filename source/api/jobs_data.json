@@ -255,6 +255,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2108125770894454784",
+      "RecruitPostId": 122900,
+      "RecruitPostName": "腾讯地图-Agent系统架构师",
+      "CountryName": "中国",
+      "LocationName": "深圳",
+      "BGName": "CSIG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "腾讯地图APP",
+      "CategoryName": "技术",
+      "Responsibility": "1.分层框架设计：划分系统分层与接口契约，定义各模块的责任边界；\n2.多Agent 编排：设计任务分解、调度与结果聚合机制，保障长任务的稳定性与可控性；\n3.记忆与上下文压缩：设计记忆结构与压缩策略，在信息保真与成本之间取得平衡；\n4.统一工具体系：制定工具接入与治理规范，建设统一的能力接入契约层；\n5.端内渲染对接：定义 Agent 输出到端内渲染的契约与降级方案；\n6.可观测性：建立 trace 与评估体系，让系统行为可追踪、可归因；\n7.演进与决策：制定技术演进路线，主持架构评审，对关键架构决策负责。",
+      "LastUpdateTime": "2026年12月09日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2108125770894454784",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "五年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2108125770894454784",
+      "Requirement": "1.有生产级 LLM / Agent 系统 0→1 架构落地经验；\r\n2.熟悉主流 Agent 框架的设计与取舍，理解框架边界而非只会调用；\r\n3.对上下文工程有体系化认知；\r\n4.优秀的跨团队技术沟通与决策能力。"
+    },
+    {
+      "Id": 0,
       "PostId": "2052685072754196480",
       "RecruitPostId": 119853,
       "RecruitPostName": "混元AI Agent Harness Engineer（北京/深圳））",
@@ -321,29 +344,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2121174204811493376",
       "Requirement": "1.本科及以上学历，3 年以上后台开发经验，精通 Go 或 C/C++，熟悉微服务架构；\r\n2.熟悉 TCP/IP、HTTP、TLS 等协议和 Linux 开发环境，至少熟练掌握 Shell 或 Python 中的一种；\r\n3.熟悉 MySQL、Redis、Kafka、ClickHouse 等中间件中的至少两种，熟悉容器和 K8s；\r\n4.熟练使用 AI 编程工具，能把任务拆解后交给 AI 执行，并对生成的代码严格审查、对质量负责；\r\n5.责任心强，有 owner 意识；学习、沟通和协作能力良好，能自我驱动成长。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2108125770894454784",
-      "RecruitPostId": 122900,
-      "RecruitPostName": "腾讯地图-Agent系统架构师",
-      "CountryName": "中国",
-      "LocationName": "深圳",
-      "BGName": "CSIG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "腾讯地图APP",
-      "CategoryName": "技术",
-      "Responsibility": "1.分层框架设计：划分系统分层与接口契约，定义各模块的责任边界；\n2.多Agent 编排：设计任务分解、调度与结果聚合机制，保障长任务的稳定性与可控性；\n3.记忆与上下文压缩：设计记忆结构与压缩策略，在信息保真与成本之间取得平衡；\n4.统一工具体系：制定工具接入与治理规范，建设统一的能力接入契约层；\n5.端内渲染对接：定义 Agent 输出到端内渲染的契约与降级方案；\n6.可观测性：建立 trace 与评估体系，让系统行为可追踪、可归因；\n7.演进与决策：制定技术演进路线，主持架构评审，对关键架构决策负责。",
-      "LastUpdateTime": "2026年10月08日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2108125770894454784",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "五年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2108125770894454784",
-      "Requirement": "1.有生产级 LLM / Agent 系统 0→1 架构落地经验；\r\n2.熟悉主流 Agent 框架的设计与取舍，理解框架边界而非只会调用；\r\n3.对上下文工程有体系化认知；\r\n4.优秀的跨团队技术沟通与决策能力。"
     },
     {
       "Id": 0,
@@ -473,7 +473,7 @@
       "ProductName": "企业微信SaaS",
       "CategoryName": "技术",
       "Responsibility": "1.负责企微 Agent Harness 核心引擎的设计与开发，包括 AgentLoop（推理-行动循环）、工具编排、指令调度、运行环境等核心能力，支撑上层多产品的能力落地；\r\n2.建设 Context Engineering 能力，包括多轮对话上下文压缩、Skill 体系、跨会话 Long-term Memory、知识检索、长任务状态快照与恢复，持续优化 token efficiency；\r\n3.独立完成端到端全栈交付，打通前端交互、后端服务、数据存储到部署运维的完整链路，负责从想法验证到生产可用的全过程；\r\n4.构建 Harness 开发者工具与可视化平台，包括执行轨迹回放、上下文编排器、工具注册中心、评测数据管理后台等，提升团队研发与调优效率；\r\n5.搭建 Agent 评测体系，通过评测数据、运行 Trace 和用户反馈定位问题，推动模型、Prompt、Context、Tool 等策略持续迭代优化；\r\n6.持续优化 Harness 运行时与工程架构，探索 Prefix Cache、流式输出（SSE/WebSocket）、任务队列、沙箱执行、可观测性等基础设施能力，保障多租户高并发场景下的稳定性与可扩展性；\r\n7.参与AI 能力的探索与落地，与算法/产品团队紧密协作，将 Context Engineering、Long-term Memory、Multi-Agent Coordination 等研究成果工程化到基础设施层，并沉淀为稳定、通用的工程能力。",
-      "LastUpdateTime": "2026年12月07日",
+      "LastUpdateTime": "2026年12月09日",
       "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2039169824982204416",
       "SourceID": 1,
       "IsCollect": false,
@@ -496,7 +496,7 @@
       "ProductName": "腾讯广告",
       "CategoryName": "技术",
       "Responsibility": "1.参与或主导投放 Agent 技术架构与核心机制建设（运行时、编排、工具 / Skill、记忆等）；\r\n2.攻坚核心业务难题：复杂任务可靠执行、多步操作的确定性与可控性、效果归因与决策质量；\r\n3.将广告投放能力封装为 Agent 工具 / 技能，打通从用户意图到广告投放读写操作的全链路；\r\n4.建设 Agent 评测与质量标准，保障对客交付的稳定性与可信度；\r\n5.紧跟 LLM / Agent 前沿，沉淀方法论并形成技术影响力。",
-      "LastUpdateTime": "2026年12月07日",
+      "LastUpdateTime": "2026年12月08日",
       "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2072321535468810240",
       "SourceID": 1,
       "IsCollect": false,
@@ -1221,29 +1221,6 @@
     },
     {
       "Id": 0,
-      "PostId": "2095435115055464448",
-      "RecruitPostId": 122314,
-      "RecruitPostName": "实时互动后台研发工程师",
-      "CountryName": "中国",
-      "LocationName": "深圳",
-      "BGName": "CSIG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "音视频PaaS",
-      "CategoryName": "技术",
-      "Responsibility": "1.负责腾讯云语音和客服智能体业务的后端架构设计与核心模块研发，支撑多场景、多租户的智能体服务体系建设；\n2.与产研、算法团队紧密协作，推动 AI 能力从原型到生产环境的完整交付，持续度量并提升 Agent 输出质量；\n3.建设 Agent 评测体系，设计评测指标与基准测试集，跟踪迭代效果，以数据驱动模型与系统的优化方向；\n4.主导 Agent 服务高可用、高并发架构的演进，持续优化 Agent 的工程化落地。",
-      "LastUpdateTime": "2026年12月08日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2095435115055464448",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "三年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2095435115055464448",
-      "Requirement": "1.本科及以上学历，计算机或软件工程相关专业，3 年及以上后台开发经验；\r\n2.熟练掌握至少一门主流后端语言（如 C/C++/Go/Java/Python/Rust），熟悉微服务架构、容器化部署与 CI/CD 流程；\r\n3.熟悉 LLM 应用栈，了解 RAG、Prompt 工程、上下文工程及主流 Agent 框架与开源生态，有 Agent 开发经验；\r\n4.熟练使用 AI Coding 工具或 Coding Agent 辅助研发，能借助 AI 工具提升编码、实验迭代、问题排查与工程协作效率；\r\n5.具备良好的工程素养，包括但不限于扎实的系统设计、问题定位与跨团队协作能力，关注代码质量、系统稳定性与性能优化，能独立负责复杂模块或系统，执行力强、做事严谨；\r\n6.有 AI 产品从 0 到 1 落地经验，或有开源项目贡献经历者优先。"
-    },
-    {
-      "Id": 0,
       "PostId": "2108014529156923392",
       "RecruitPostId": 122890,
       "RecruitPostName": "实时互动后台研发工程师",
@@ -1264,6 +1241,29 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2108014529156923392",
       "Requirement": "1.本科以上学历，计算机或相关专业，3年以上后台开发经验；\r\n2.熟练掌握C/C++/Go开发语言，熟练掌握常用数据结构和算法，具备良好的编码习惯和优秀的编码能力；\r\n3.精通Linux/Unix操作系统，对TCP/IP协议有深入了解，熟悉数据库、安全、网络、消息队列相关知识；\r\n4.具备很强的团队精神、良好的表达和沟通能力，工作认真负责；\r\n5.有海量服务、高并发后台服务系统开发经验者优先；\r\n6.具备良好的系统设计、问题定位与跨团队协作能力,能独立负责复杂模块/系统,执行力强；\r\n7.熟练使用 Al Coding 工具或 Coding Agent 辅助研发，具备通过 AI 工具提升代码开发、实验迭代、问题排查和工程协作效率的能力。"
+    },
+    {
+      "Id": 0,
+      "PostId": "2095435115055464448",
+      "RecruitPostId": 122314,
+      "RecruitPostName": "实时互动后台研发工程师",
+      "CountryName": "中国",
+      "LocationName": "深圳",
+      "BGName": "CSIG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "音视频PaaS",
+      "CategoryName": "技术",
+      "Responsibility": "1.负责腾讯云语音和客服智能体业务的后端架构设计与核心模块研发，支撑多场景、多租户的智能体服务体系建设；\n2.与产研、算法团队紧密协作，推动 AI 能力从原型到生产环境的完整交付，持续度量并提升 Agent 输出质量；\n3.建设 Agent 评测体系，设计评测指标与基准测试集，跟踪迭代效果，以数据驱动模型与系统的优化方向；\n4.主导 Agent 服务高可用、高并发架构的演进，持续优化 Agent 的工程化落地。",
+      "LastUpdateTime": "2026年12月08日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2095435115055464448",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "三年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2095435115055464448",
+      "Requirement": "1.本科及以上学历，计算机或软件工程相关专业，3 年及以上后台开发经验；\r\n2.熟练掌握至少一门主流后端语言（如 C/C++/Go/Java/Python/Rust），熟悉微服务架构、容器化部署与 CI/CD 流程；\r\n3.熟悉 LLM 应用栈，了解 RAG、Prompt 工程、上下文工程及主流 Agent 框架与开源生态，有 Agent 开发经验；\r\n4.熟练使用 AI Coding 工具或 Coding Agent 辅助研发，能借助 AI 工具提升编码、实验迭代、问题排查与工程协作效率；\r\n5.具备良好的工程素养，包括但不限于扎实的系统设计、问题定位与跨团队协作能力，关注代码质量、系统稳定性与性能优化，能独立负责复杂模块或系统，执行力强、做事严谨；\r\n6.有 AI 产品从 0 到 1 落地经验，或有开源项目贡献经历者优先。"
     },
     {
       "Id": 0,
@@ -1382,6 +1382,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2074478776548507648",
+      "RecruitPostId": 120995,
+      "RecruitPostName": "TAB实验中台-#后台开发工程师#",
+      "CountryName": "中国",
+      "LocationName": "深圳",
+      "BGName": "PCG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "TAB实验中台",
+      "CategoryName": "技术",
+      "Responsibility": "1.支持腾讯一站式的 A/B 实验平台建设，覆盖整个实验流程后台系统的开发建设和运营；\n2.设计高并发、高性能、高可用的服务端架构，确保系统的可扩展性，应对快速变化的市场形势而带来的需求变化，持续提升系统在大规模分布式系统环境下高并发、海量请求数下的高处理性能，解决各类潜在系统技术风险，保证实验平台的安全、稳定、可靠运行；\n3.深入产品迭代讨论，与项目团队紧密协作，洞察业务和技术之间的映射关系，通过技术手段推动/解决/完成业务开发。",
+      "LastUpdateTime": "2026年12月09日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2074478776548507648",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "一年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2074478776548507648",
+      "Requirement": "1.计算机或相关本科及以上学历；\r\n2.计算机基础扎实，掌握操作系统，网络、数据结构和算法等专业知识，熟悉后台开发技术栈，熟悉微服务架构和治理；\r\n3.编程能力扎实，熟悉至少一门golang/C++等常用的后台开发语言，熟练单元测试，掌握常用的设计模式；\r\n4.熟悉分布式系统原理以及相关中间件，熟悉常用的数据库存储和中间件，有参与开发过大规模分布式系统者优先；\r\n5.熟悉云原生的基础架构，有helm charts、Kubernetes等使用经验者优先；\r\n6.具有海量后台服务相关经验者优先；\r\n7.具有良好的学习、沟通、团队协作、分析解决问题能力，强责任心和强自我驱动者优先。"
+    },
+    {
+      "Id": 0,
       "PostId": "2089991944880173056",
       "RecruitPostId": 121941,
       "RecruitPostName": "QQ游戏大厅-后台开发工程师",
@@ -1402,29 +1425,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2089991944880173056",
       "Requirement": "1.计算机相关专业本科及以上学历，3年以上后台开发经验；\n2.熟练掌握C++和go开发语言，熟悉常用数据结构和算法；\n3.熟悉Linux系统及常用运维工具，有高并发、分布式系统开发经验者优先；\n4.具备良好的代码规范和文档习惯，有较强的问题分析和解决能力；\n5.良好的沟通协作能力和团队合作精神，能承受一定的工作压力。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2074478776548507648",
-      "RecruitPostId": 120995,
-      "RecruitPostName": "TAB实验中台-#后台开发工程师#",
-      "CountryName": "中国",
-      "LocationName": "深圳",
-      "BGName": "PCG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "TAB实验中台",
-      "CategoryName": "技术",
-      "Responsibility": "1.支持腾讯一站式的 A/B 实验平台建设，覆盖整个实验流程后台系统的开发建设和运营；\n2.设计高并发、高性能、高可用的服务端架构，确保系统的可扩展性，应对快速变化的市场形势而带来的需求变化，持续提升系统在大规模分布式系统环境下高并发、海量请求数下的高处理性能，解决各类潜在系统技术风险，保证实验平台的安全、稳定、可靠运行；\n3.深入产品迭代讨论，与项目团队紧密协作，洞察业务和技术之间的映射关系，通过技术手段推动/解决/完成业务开发。",
-      "LastUpdateTime": "2026年11月09日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2074478776548507648",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "一年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2074478776548507648",
-      "Requirement": "1.计算机或相关本科及以上学历；\r\n2.计算机基础扎实，掌握操作系统，网络、数据结构和算法等专业知识，熟悉后台开发技术栈，熟悉微服务架构和治理；\r\n3.编程能力扎实，熟悉至少一门golang/C++等常用的后台开发语言，熟练单元测试，掌握常用的设计模式；\r\n4.熟悉分布式系统原理以及相关中间件，熟悉常用的数据库存储和中间件，有参与开发过大规模分布式系统者优先；\r\n5.熟悉云原生的基础架构，有helm charts、Kubernetes等使用经验者优先；\r\n6.具有海量后台服务相关经验者优先；\r\n7.具有良好的学习、沟通、团队协作、分析解决问题能力，强责任心和强自我驱动者优先。"
     },
     {
       "Id": 0,
@@ -2003,6 +2003,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2097970514055315456",
+      "RecruitPostId": 122466,
+      "RecruitPostName": "微信小店-后台开发工程师-交易基础(带货方向)",
+      "CountryName": "中国",
+      "LocationName": "广州",
+      "BGName": "WXG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "微信交易平台",
+      "CategoryName": "技术",
+      "Responsibility": "1.负责微信小店交易基础能力的开发与维护，包括但不限于商品库、订单、营销、带货等；\n2.负责微信小店与各场景连接的开发与维护，包括但不限于视频号、公众号等；\n3.持续提升用户交易体验，完善商家经营能力；\n4.确保系统的稳定性、可扩展性和安全性。",
+      "LastUpdateTime": "2026年12月09日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2097970514055315456",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "一年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2097970514055315456",
+      "Requirement": "1.本科及以上学历，计算机相关专业；\r\n2.熟悉C/C++编译类语言, 有2年或以上服务端开发经验；\r\n3.有电商业务开发经验者优先；\r\n4.有海量服务开发、网络通信优化、计算性能优化经验者优先；\r\n5.有类OI/ACM-ICPC竞赛背景优先；\r\n6.希望你热爱编程，喜欢钻研技术，愿意深入思考，接受挑战。"
+    },
+    {
+      "Id": 0,
       "PostId": "2056671347148505088",
       "RecruitPostId": 120144,
       "RecruitPostName": "微信开放平台-后台开发工程师-运营治理方向",
@@ -2046,29 +2069,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2099328402279546880",
       "Requirement": "1.大学本科及以上学历，计算机相关专业，3 年以上后台研发经验；熟悉 Linux 操作系统，熟练掌握 Go、Python 等开发语言；\r\n2.熟练掌握容器与云原生技术栈（Docker / Kubernetes ），具备 GPU 集群上服务编排与资源调度的实践经验；\r\n3.熟悉高并发、高可用分布式系统的设计与运营，掌握限流、熔断、优雅上下线等服务治理手段；熟悉 HTTP、gRPC、SSE 等协议，具备流式长连接场景下的问题定位能力；\r\n4.具备良好的沟通表达能力及团队协作精神，有较强的主动性、责任心与执行力，能独立承担任务并具备系统进度把控能力；\r\n5.加分项：了解 vLLM、SGLang 等推理引擎的核心机制（连续批处理、PagedAttention、前缀缓存、TP/PP 并行、PD 分离等），有部署、调优或性能定位经验。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2097970514055315456",
-      "RecruitPostId": 122466,
-      "RecruitPostName": "微信小店-后台开发工程师-交易基础(带货方向)",
-      "CountryName": "中国",
-      "LocationName": "广州",
-      "BGName": "WXG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "微信交易平台",
-      "CategoryName": "技术",
-      "Responsibility": "1.负责微信小店交易基础能力的开发与维护，包括但不限于商品库、订单、营销、带货等；\n2.负责微信小店与各场景连接的开发与维护，包括但不限于视频号、公众号等；\n3.持续提升用户交易体验，完善商家经营能力；\n4.确保系统的稳定性、可扩展性和安全性。",
-      "LastUpdateTime": "2026年11月09日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2097970514055315456",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "一年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2097970514055315456",
-      "Requirement": "1.本科及以上学历，计算机相关专业；\r\n2.熟悉C/C++编译类语言, 有2年或以上服务端开发经验；\r\n3.有电商业务开发经验者优先；\r\n4.有海量服务开发、网络通信优化、计算性能优化经验者优先；\r\n5.有类OI/ACM-ICPC竞赛背景优先；\r\n6.希望你热爱编程，喜欢钻研技术，愿意深入思考，接受挑战。"
     },
     {
       "Id": 0,
@@ -2474,7 +2474,7 @@
       "ProductName": "腾讯云",
       "CategoryName": "技术",
       "Responsibility": "1.负责云采购供应领域的 AI 数据与智能应用平台建设，围绕规划、采购、供应保障、库存与风险分析等场景，打造行业标杆 AI 产品，推动 AI 能力规模化落地；\r\n2.围绕 AI 场景构建面向智能应用的数据体系，包括数据资产组织、业务语义建模、Schema 增强与知识沉淀等能力，使供应链数据能够被 AI Agent 和业务应用准确理解、高效消费；\r\n3.推动数据与业务能力的服务化、标准化，建设统一的数据消费与工具调用能力，包括 API、MCP Tool、CLI、Skill、Workflow 等，实现能力的可调用、可组合与可复用；\r\n4.主导复杂平台架构设计与关键技术方案落地，完善 AI Agent 编排、异步任务、服务治理与可观测性等工程能力，保障平台的稳定性、性能、安全性和可扩展性；\r\n5.与云供应、采购及运营团队紧密协作，深入理解服务器与关键部件的业务场景和数据口径，将业务需求沉淀为平台化能力，持续推动云供应链 AI 产品与数据基础设施演进。",
-      "LastUpdateTime": "2026年09月17日",
+      "LastUpdateTime": "2026年12月09日",
       "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2097954502169767936",
       "SourceID": 1,
       "IsCollect": false,
@@ -2713,29 +2713,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2112508935415181312",
       "Requirement": "1.本科及以上学历，计算机、软件工程或相关专业优先；\n2.熟悉分布式系统及常见后端技术，理解高并发、异步任务、缓存、消息队列和数据库设计，重视数据一致性、幂等性与异常恢复，能够根据业务特点选择合理的实现方案；\n3.理解大模型推理服务的工程特点，熟悉模型 API 接入、流式响应、Token 与上下文管理，了解工具调用等机制，能够处理不同模型及供应商的接口与能力差异；\n4.具备较强的系统设计和抽象能力，能够将具体业务需求转化为边界清晰、可扩展、可维护的平台模块，避免重复建设和过度设计；\n5.具有较强的主动性、责任心和跨团队协作能力。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2086660563961823232",
-      "RecruitPostId": 121750,
-      "RecruitPostName": "数据中台-#全栈开发工程师#",
-      "CountryName": "中国",
-      "LocationName": "深圳",
-      "BGName": "PCG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "天象",
-      "CategoryName": "技术",
-      "Responsibility": "1.负责数据中台的整体架构设计与开发，包括数据采集、存储、处理及展示等全流程；\r\n2.参与数据中台核心模块的开发，确保系统的高可用性、高性能和可扩展性；\r\n3.与业务团队紧密合作，理解业务需求，提供数据支持和解决方案，推动数据驱动决策；\r\n4.优化现有数据中台系统，提升数据处理效率，降低系统运维成本；\r\n5.编写高质量代码，参与代码评审，确保代码的可维护性和规范性；\r\n6.持续跟踪大数据和前端技术发展趋势，引入新技术提升数据中台的技术水平。",
-      "LastUpdateTime": "2026年11月09日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2086660563961823232",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "一年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2086660563961823232",
-      "Requirement": "1.计算机相关专业本科及以上学历，1年以上全栈开发经验，有大数据相关项目经验优先；\n2.熟练掌握至少一种后端开发语言（如Java、Python、Go等）和一种前端框架（如React、Vue等）；\n3.熟悉大数据处理技术栈，如Hadoop、Spark、Flink、Kafka等，有实际项目经验；\n4.熟悉数据库技术，包括关系型数据库（如MySQL、PostgreSQL）和NoSQL（如HBase、MongoDB）；\n5.具备良好的系统设计能力，能够独立完成复杂系统的架构设计和开发；\n6.具备良好的沟通能力和团队协作精神，能够承受一定的工作压力；\n7.具备vibe coding实战经验，掌握如何使用AI 写出高质量的代码，了解主要的开源模型技术原理与优劣势；\n8.有数据中台、数据仓库或BI系统开发经验者优先。"
     },
     {
       "Id": 0,
@@ -3452,6 +3429,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2038814818466689024",
+      "RecruitPostId": 118965,
+      "RecruitPostName": "AI Infra研发工程师-上海/北京/深圳",
+      "CountryName": "中国",
+      "LocationName": "上海",
+      "BGName": "CSIG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "腾讯云",
+      "CategoryName": "技术",
+      "Responsibility": "1.GPU机型性能评估： 主导不同GPU芯片（含国产芯片及英伟达等国外AI芯片）的性能对比与适配评估，深入理解芯片架构并搭建配套的基准评估工具链；\r\n2.训推框架开发与优化：基于云平台和业界常见训推框架，开发加速方案，满足公有云客户对性能的极致需求；\r\n3.支持主流GPU和异构AI芯片，优化大模型推理性能，打造极致性能成本优势；\r\n4.应用优化：参与重点项目POC和现网问题保障，分析性能瓶颈，快速定位和解决重点问题；\r\n5.前沿技术探索：跟踪学术动态，将最新研究成果转化为框架功能，提升产品竞争力。",
+      "LastUpdateTime": "2026年12月09日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2038814818466689024",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "三年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2038814818466689024",
+      "Requirement": "1.熟悉主流的大模型推理框架及其加速技术，如vLLM、SGlang、TensorRT-LLM等，熟练分析单机及分布式情况下的性能热点和优化手段；\r\n2.熟悉业界主流开源模型结构，例如DeepSeek、Qwen、Wan、Flux等；\r\n3.熟悉主流的训练框架和分布式框架，包括Megatron-LM、DeepSpeed、verL、LLama-factory等，熟悉常见的分布式并行策略，了解显存、通信与计算相关性能瓶颈和优化手段；\r\n4.熟悉自动驾驶相关算法者优先，例如BEVformer、MapTRV2、SparseDrive、FlashOCC、Pointpillars等，熟练分析自驾场景的性能瓶颈和优化方案；\r\n5.熟悉CUDA编程、高性能计算优化（如算子融合、通信优化）者优先；\r\n6.熟悉NCCL、MPI等集合通信算法者优先；\r\n7.工程经验上具备大型项目架构设计能力，能独立解决性能调优、多节点调试等复杂问题；\r\n8.具备良好的沟通能力与团队协作精神，有强烈的技术热情者优先；\r\n9.上述训练、推理至少要求熟悉一个场景；两者都熟悉者优化。"
+    },
+    {
+      "Id": 0,
       "PostId": "2130143456511832064",
       "RecruitPostId": 124041,
       "RecruitPostName": "AI Infra 异构计算性能优化工程师",
@@ -3472,29 +3472,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2130143456511832064",
       "Requirement": "1.人工智能、计算机、数学等相关专业；\r\n2.3年以上 AI 研发或项目经验，有云计算领域相关经验优先；\r\n3.推理：熟悉常见的推理框架（VLLM/SGLang），KVcache原理、Agent能力；在开源社区有高质量贡献的更佳；\r\n4.训练：熟悉深度学习框架(Pytorch, DeepSpeed、Megatron-LM等)，熟悉各组件和类库，常见AI模型；有千卡以上规模训练经验的更佳；\r\n5.熟悉行业内人工智能平台、机器学习实现方案，熟悉主流云计算厂商 AI 产品特点，有 AI 研发经验者优先；\r\n6.熟悉业界流行的显卡虚拟化技术，对Nvidia/AMD/Intel等GPU技术有较深理解的优先；\r\n7.对GPU，分布式计算，RDMA，MPI，GPU Direct 等技术有了解和使用经验优先；\r\n8.精通C++、Python等开发语言，熟练掌握Linux软件开发技术；\r\n9.有一定的管理能力，具备丰富的产品规划和设计经验，对人工智能技术及行业有前瞻性战略思考；\r\n10.清晰的逻辑分析和表达能力，乐观积极，具有较强的责任心和执行力。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2038814818466689024",
-      "RecruitPostId": 118965,
-      "RecruitPostName": "AI Infra研发工程师-上海/北京/深圳",
-      "CountryName": "中国",
-      "LocationName": "上海",
-      "BGName": "CSIG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "腾讯云",
-      "CategoryName": "技术",
-      "Responsibility": "1.GPU机型性能评估： 主导不同GPU芯片（含国产芯片及英伟达等国外AI芯片）的性能对比与适配评估，深入理解芯片架构并搭建配套的基准评估工具链；\r\n2.训推框架开发与优化：基于云平台和业界常见训推框架，开发加速方案，满足公有云客户对性能的极致需求；\r\n3.支持主流GPU和异构AI芯片，优化大模型推理性能，打造极致性能成本优势；\r\n4.应用优化：参与重点项目POC和现网问题保障，分析性能瓶颈，快速定位和解决重点问题；\r\n5.前沿技术探索：跟踪学术动态，将最新研究成果转化为框架功能，提升产品竞争力。",
-      "LastUpdateTime": "2026年12月02日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2038814818466689024",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "三年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2038814818466689024",
-      "Requirement": "1.熟悉主流的大模型推理框架及其加速技术，如vLLM、SGlang、TensorRT-LLM等，熟练分析单机及分布式情况下的性能热点和优化手段；\r\n2.熟悉业界主流开源模型结构，例如DeepSeek、Qwen、Wan、Flux等；\r\n3.熟悉主流的训练框架和分布式框架，包括Megatron-LM、DeepSpeed、verL、LLama-factory等，熟悉常见的分布式并行策略，了解显存、通信与计算相关性能瓶颈和优化手段；\r\n4.熟悉自动驾驶相关算法者优先，例如BEVformer、MapTRV2、SparseDrive、FlashOCC、Pointpillars等，熟练分析自驾场景的性能瓶颈和优化方案；\r\n5.熟悉CUDA编程、高性能计算优化（如算子融合、通信优化）者优先；\r\n6.熟悉NCCL、MPI等集合通信算法者优先；\r\n7.工程经验上具备大型项目架构设计能力，能独立解决性能调优、多节点调试等复杂问题；\r\n8.具备良好的沟通能力与团队协作精神，有强烈的技术热情者优先；\r\n9.上述训练、推理至少要求熟悉一个场景；两者都熟悉者优化。"
     },
     {
       "Id": 0,
@@ -3734,7 +3711,7 @@
     },
     {
       "name": "AI",
-      "value": 179
+      "value": 178
     },
     {
       "name": "扎实",
@@ -3746,7 +3723,7 @@
     },
     {
       "name": "PYTHON",
-      "value": 60
+      "value": 59
     },
     {
       "name": "主流",
@@ -3777,16 +3754,16 @@
       "value": 37
     },
     {
-      "name": "代码",
-      "value": 37
-    },
-    {
       "name": "微信",
       "value": 36
     },
     {
-      "name": "GO",
+      "name": "代码",
       "value": 36
+    },
+    {
+      "name": "GO",
+      "value": 35
     },
     {
       "name": "深度",
@@ -3833,24 +3810,24 @@
       "value": 28
     },
     {
-      "name": "JAVA",
-      "value": 27
-    },
-    {
       "name": "领域",
       "value": 26
     },
     {
-      "name": "专业本科",
+      "name": "JAVA",
       "value": 26
     },
     {
-      "name": "掌握",
+      "name": "专业本科",
       "value": 25
+    },
+    {
+      "name": "调用",
+      "value": 24
     }
   ],
   "stats": {
-    "total": 162,
-    "update_time": "2026-12-08 10:09:59"
+    "total": 161,
+    "update_time": "2026-12-09 10:09:41"
   }
 }
