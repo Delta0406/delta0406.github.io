@@ -2543,7 +2543,7 @@
       "ProductName": "小程序",
       "CategoryName": "技术",
       "Responsibility": "1.负责微信小程序智能体评测平台的设计与开发，保障大规模、高频次评测任务的稳定运行；\r\n2.协同算法与业务团队进行评测 Badcase 的链路排查与归因，参与Agent 核心链路的开发与调优，反哺评测能力迭代。",
-      "LastUpdateTime": "2026年12月11日",
+      "LastUpdateTime": "2026年12月13日",
       "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2089604837229641728",
       "SourceID": 1,
       "IsCollect": false,
@@ -3828,6 +3828,6 @@
   ],
   "stats": {
     "total": 161,
-    "update_time": "2026-12-12 13:59:35"
+    "update_time": "2026-12-13 12:07:33"
   }
 }
