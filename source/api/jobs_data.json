@@ -1543,6 +1543,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2131387574575607808",
+      "RecruitPostId": 124118,
+      "RecruitPostName": "微信小店-后台开发工程师-商业基建",
+      "CountryName": "中国",
+      "LocationName": "广州",
+      "BGName": "WXG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "微信交易平台",
+      "CategoryName": "技术",
+      "Responsibility": "1.负责微信电商的交易保障体系以及平台运营系统的后台开发工作，包括但不限于入驻、商家客服、平台客服、物流、运费险、售后、纠纷、知识库系统等；\r\n2.重点提升微信生态内的用户电商交易体验，确保系统稳定性和高效性；\r\n3.共同参与产品设计，负责新特性的后台系统设计与实现，推动业务功能迭代升级。",
+      "LastUpdateTime": "2026年12月28日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2131387574575607808",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "三年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2131387574575607808",
+      "Requirement": "1.本科及以上学历，计算机相关专业毕业；\r\n2.至少1年以上Linux/Unix后台开发工作经验，熟悉后台开发流程；\r\n3.精通C/C++开发语言，熟练掌握常用算法和数据结构；\r\n4.熟悉TCP/UDP协议网络编程，能够编写shell脚本进行自动化部署和维护；\r\n5.具备高并发、高性能服务系统设计经验及能力，能够独立承担系统设计工作；\r\n6.有海量服务、高性能、分布式系统设计及开发经验者优先考虑；\r\n7.良好的学习能力、沟通能力、团队协作能力，以及分析问题解决问题的能力，责任心强。"
+    },
+    {
+      "Id": 0,
       "PostId": "2121086557418078208",
       "RecruitPostId": 123699,
       "RecruitPostName": "腾讯云-MaaS产品后台高级研发工程师",
@@ -2198,7 +2221,7 @@
       "ProductName": "企业微信SaaS",
       "CategoryName": "技术",
       "Responsibility": "1.负责企业微信智能助理的后台核心功能开发，包括账号管理、智能对话、业务工程、消息流转等能力建设，支持复杂企业办公场景的智能化处理；\n2.构建和优化智能助理服务架构，保障系统高可用性与低延迟响应，持续提升智能助理的交互体验与协同效率；\n3.打通企业自有数据与服务，结合大模型能力持续扩展智能助理的业务边界，提升产品竞争力；\n4.负责系统架构的持续演进与性能优化，包括分布式服务治理、资源调度与并发控制，保障系统稳定性和扩展性。",
-      "LastUpdateTime": "2026年12月24日",
+      "LastUpdateTime": "2026年12月28日",
       "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2026648914832293888",
       "SourceID": 1,
       "IsCollect": false,
@@ -2207,29 +2230,6 @@
       "company": "腾讯",
       "link": "https://careers.tencent.com/jobdesc.html?postId=2026648914832293888",
       "Requirement": "1.计算机/人工智能相关专业，1年以上工程开发经验；\n2.具备良好的编程能力，熟悉C++，有2年以上Linux/Unix后台开发工作经验；\n3.了解大模型相关技术原理，有智能体/智能助理相关项目开发经验者优先；\n4.具备良好的问题分析与解决能力，沟通协作能力强，责任心强；\n5.拥有企业级SaaS、协同办公或ToB平台开发背景者优先。"
-    },
-    {
-      "Id": 0,
-      "PostId": "2037467994921271296",
-      "RecruitPostId": 118911,
-      "RecruitPostName": "企业微信-AI应用后台开发工程师-AI大模型应用（成都/北京）",
-      "CountryName": "中国",
-      "LocationName": "广州",
-      "BGName": "WXG",
-      "ComCode": "",
-      "ComName": "",
-      "ProductName": "企业微信SaaS",
-      "CategoryName": "技术",
-      "Responsibility": "1.负责企业微信AI应用后台系统的设计、开发与迭代，集成大模型能力，为企业用户提供智能对话、RAG检索增强、任务自动化等场景服务；\n2.构建高可用、低延迟的模型调用与服务调度框架，优化AI请求链路的稳定性与性能；\n3.负责RAG流程各环节的需求研发与性能调优，持续提升检索与生成效果；\n4.与AI产品、算法团队紧密协作，推动LLM功能在企微生态中的落地，扩展AI应用能力矩阵；\n5.负责分布式后台服务的功能开发、容灾设计与性能调优，保障系统在高并发场景下的可靠性。",
-      "LastUpdateTime": "2026年12月24日",
-      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2037467994921271296",
-      "SourceID": 1,
-      "IsCollect": false,
-      "IsValid": true,
-      "RequireWorkYearsName": "一年以上工作经验",
-      "company": "腾讯",
-      "link": "https://careers.tencent.com/jobdesc.html?postId=2037467994921271296",
-      "Requirement": "1.计算机/人工智能相关专业，1年以上AI应用开发经验；\n2.具备良好的编程能力，精通C++，有3年以上Linux/Unix后台开发工作经验；\n3.了解大模型相关技术原理与基础知识，具备RAG等相关开发经验者优先；\n4.沟通能力强、良好的学习能力、团队协作能力，分析问题解决问题能力强，责任心强；\n5.对探索前沿技术有热情，具备独立探索前沿技术的能力；\n6.拥有ToB项目开发经验者优先。"
     },
     {
       "Id": 0,
@@ -3015,6 +3015,29 @@
     },
     {
       "Id": 0,
+      "PostId": "2037467994921271296",
+      "RecruitPostId": 118911,
+      "RecruitPostName": "企业微信-AI应用后台开发工程师-AI大模型应用（成都/北京）",
+      "CountryName": "中国",
+      "LocationName": "广州",
+      "BGName": "WXG",
+      "ComCode": "",
+      "ComName": "",
+      "ProductName": "企业微信SaaS",
+      "CategoryName": "技术",
+      "Responsibility": "1.负责企业微信AI应用后台系统的设计、开发与迭代，集成大模型能力，为企业用户提供智能对话、RAG检索增强、任务自动化等场景服务；\n2.构建高可用、低延迟的模型调用与服务调度框架，优化AI请求链路的稳定性与性能；\n3.负责RAG流程各环节的需求研发与性能调优，持续提升检索与生成效果；\n4.与AI产品、算法团队紧密协作，推动LLM功能在企微生态中的落地，扩展AI应用能力矩阵；\n5.负责分布式后台服务的功能开发、容灾设计与性能调优，保障系统在高并发场景下的可靠性。",
+      "LastUpdateTime": "2026年12月24日",
+      "PostURL": "http://careers.tencent.com/jobdesc.html?postId=2037467994921271296",
+      "SourceID": 1,
+      "IsCollect": false,
+      "IsValid": true,
+      "RequireWorkYearsName": "一年以上工作经验",
+      "company": "腾讯",
+      "link": "https://careers.tencent.com/jobdesc.html?postId=2037467994921271296",
+      "Requirement": "1.计算机/人工智能相关专业，1年以上AI应用开发经验；\n2.具备良好的编程能力，精通C++，有3年以上Linux/Unix后台开发工作经验；\n3.了解大模型相关技术原理与基础知识，具备RAG等相关开发经验者优先；\n4.沟通能力强、良好的学习能力、团队协作能力，分析问题解决问题能力强，责任心强；\n5.对探索前沿技术有热情，具备独立探索前沿技术的能力；\n6.拥有ToB项目开发经验者优先。"
+    },
+    {
+      "Id": 0,
       "PostId": "2034117544100655104",
       "RecruitPostId": 118617,
       "RecruitPostName": "AI infra异构计算研发工程师",
@@ -3528,19 +3551,19 @@
     },
     {
       "name": "网络",
-      "value": 42
+      "value": 43
     },
     {
       "name": "并发",
-      "value": 42
+      "value": 43
     },
     {
       "name": "LINUX",
-      "value": 41
+      "value": 42
     },
     {
       "name": "微信",
-      "value": 39
+      "value": 40
     },
     {
       "name": "评测",
@@ -3572,7 +3595,11 @@
     },
     {
       "name": "数据结构",
-      "value": 32
+      "value": 33
+    },
+    {
+      "name": "分布式系统",
+      "value": 31
     },
     {
       "name": "机制",
@@ -3580,10 +3607,6 @@
     },
     {
       "name": "代码",
-      "value": 30
-    },
-    {
-      "name": "分布式系统",
       "value": 30
     },
     {
@@ -3620,7 +3643,7 @@
     }
   ],
   "stats": {
-    "total": 152,
-    "update_time": "2026-12-27 04:45:52"
+    "total": 153,
+    "update_time": "2026-12-28 05:11:25"
   }
 }
